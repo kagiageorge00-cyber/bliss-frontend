@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://blissconnect.co.ke/sitemap.xml

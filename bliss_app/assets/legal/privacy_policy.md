@@ -1,0 +1,115 @@
+BLISS CONNECT CUSTOMER PRIVACY POLICY
+Working customer draft — version 2026-10-25
+
+PUBLICATION AND ACCURACY NOTICE
+This is a working privacy notice drafted from the customer-account and messaging features visible in the Bliss Connect software. It is not legal advice. The business has not yet supplied its confirmed registered legal identity, privacy-office contact, jurisdictions of operation, approved retention schedule, production hosting locations, complete vendor list, or an independently verified data-protection contact. Those facts must be completed and checked against the live systems before publication. This notice avoids inventing an address, regulator, retention period, or legal entity. Until those details are approved, customers should use the contact route shown inside the Platform for privacy enquiries.
+
+1. Purpose and scope
+This Privacy Policy describes how Bliss Communication (“Bliss,” “we,” “us,” or “our”) intends to handle personal information when an individual uses the Bliss Connect customer application, account creation and sign-in screens, messaging and support features, or customer-facing service journeys in the wider Bliss software (together, the “Platform”). It covers prospective customers, existing customers, people who contact support, and individuals whose information is provided to us in connection with a customer enquiry. It should be read with the Terms of Use and the separate Communications and Notification Policy.
+
+“Personal information” or “personal data” means information that identifies, relates to, describes, or can reasonably be associated with a person, as those terms are defined under the law applicable to that person. The exact legal terminology varies by country. We handle information according to the purposes communicated to you, the choices you make, the service you request, and applicable law. A separate employer, candidate, staff, agent, or administrator portal may have additional notices and rules; a customer notice does not replace those role-specific documents.
+
+The organization that determines the purposes and means of processing must be named in the final published version. Its registered business name, registration details, operating address, privacy contact, and relevant data-protection officer details, if one is required, have not been confirmed in this draft. Completing that identity is a publication requirement, not a reason to ignore rights supplied by applicable law.
+
+2. Information collected directly from you
+When you register or complete a customer profile, the Platform requests your full name, location, mobile number, WhatsApp number, and email address. After registration, you can select the Bliss Connect services that interest you. If you register with email and password, the account service receives a password so that it can create a credential record; the backend implementation is designed to store a salted password hash rather than the plain-text password. Do not place a password, full payment-card number, or security code in a chat, service form, email, or support request.
+
+When you make an enquiry or use a service, we may ask for additional information relevant to that service. Depending on the request, this may include a CV, employment history, qualifications, experience, preferred destination, job title, application reference, travel itinerary, passport or identity details, proof of address, payment reference, appointment details, medical or health information, or documents requested by an employer, supplier, clinic, or government authority. We should tell you why information is needed and who will receive it before requesting particularly sensitive material whenever the service and law permit. Do not submit information merely because a field is visible; provide only what is needed for your actual request.
+
+Messages, attachments, feedback, complaint details, service preferences, consent choices, notification settings, and the contents of communications you send to Bliss may also be collected. If you contact us by phone, email, WhatsApp, in-app chat, appointment, or another channel, we may keep a record of the inquiry, the response, and relevant administrative details to follow up, provide customer care, maintain a service history, or address a dispute.
+
+3. Information created by using the Platform
+The Platform and its service providers may create account identifiers, login records, security events, consent timestamps, application references, communication identifiers, delivery or failure status, attachment metadata, and support or workflow records. A customer profile may contain its creation and update times, selected services, authentication provider, and whether required profile fields have been completed. The account backend records the terms version and notification and campaign consent choices, including the channels selected for those communications.
+
+The application may process technical information such as device or browser type, operating system, language, application version, network address, timestamps, crash or diagnostic information, and security-related events. The exact information depends on the device, system configuration, the libraries in use, and applicable permissions. This draft does not claim that analytics, advertising tracking, precise GPS location, contact-list access, or background location is collected. If any such technology or permission is added, Bliss should provide a clear notice and obtain consent where required before use.
+
+If you enable device notifications, the messaging system may receive a device or browser token, platform identifier, and account association needed to route an alert. The operating system or browser separately processes your permission choice. A notification token is a technical identifier, not a substitute for your email or a guarantee that a message was delivered or read.
+
+4. Sources other than you
+We may receive information from an identity provider when you choose a sign-in method; from an employer, recruiter, agent, travel provider, clinic, payment processor, government office, or another service partner involved in your request; from a person you authorize to act for you; or from an official public source where a lawful service requires verification. We should limit such information to what is relevant, permitted, and reasonably necessary.
+
+If a third party gives Bliss information about you, we may use it to respond to a specific request, verify an application, manage a booking, detect fraud, or meet a legal duty. Where the law requires us to provide a separate notice, we will do so. If information is unexpectedly received, outdated, or apparently incorrect, ask us to correct it and identify the relevant record. We may need to check the source before changing a record that affects a legal application or payment.
+
+5. Why information is used
+We use customer information to create, authenticate, and protect an account; confirm identity where reasonably necessary; associate the account with service requests; reply to messages; direct a query to the appropriate customer-care, recruitment, visa, travel, document, marketplace, appointment, or support team; provide updates; and maintain records of agreed service actions.
+
+We may use relevant details to review a service request, prepare or transmit an application, arrange a meeting, coordinate with an employer or supplier, facilitate a payment, communicate a booking change, respond to a complaint, or meet a legal requirement. Information supplied for one service should not automatically be treated as authorization to apply for every other service or send a profile to every employer. Where the information will be used for a materially different purpose, we should explain the purpose and obtain any consent or other legal authorization required.
+
+Information may also be used to maintain service quality, troubleshoot a problem, secure systems, prevent spam or account fraud, investigate misuse, understand aggregate service demand, train staff who need access, and enforce the Terms. Reports for planning or product improvement should be aggregated or de-identified where appropriate. We do not intend to sell customer personal data as a standalone data product. Any advertising, data-sharing, or profiling practice beyond service administration would need a clear notice and an appropriate legal basis.
+
+6. Legal bases and choices
+The applicable legal basis depends on the country and the particular purpose. Depending on the law, Bliss may rely on steps requested before entering a service agreement, performance of a contract, compliance with a legal obligation, legitimate interests balanced against your rights, consent, or another basis specifically recognized by law. This draft does not assert one universal legal basis for every country or data category.
+
+Where consent is the appropriate basis, Bliss should ask clearly, identify the purpose and channel, record the choice, and make it possible to withdraw consent without undue difficulty. The choice to receive optional promotional messages is separate from the need to receive essential account or application communications. A service form may require information genuinely needed to deliver a requested service, but must not disguise unrelated optional consent as a condition of service.
+
+If we rely on a legitimate interest, the final privacy materials should identify the purpose and explain how the interest is balanced against the person’s rights, as required by applicable law. You may object where the law gives that right. A request to stop optional marketing does not automatically require Bliss to stop processing essential application records, fraud-prevention data, or a record that law requires it to keep.
+
+7. Recipients and sharing
+We may provide information to Bliss personnel who need it to answer an enquiry, administer a service, handle a complaint, protect a customer, or meet a legal obligation. Access should be limited by role and business need. We may also share relevant information with an employer or recruiter for a job application you ask us to facilitate; an airline, hotel, booking provider, travel distributor, or transport supplier for a travel request; a clinic or appointment system for a medical booking; an authorized document processor; a payment provider for a transaction; or a government authority when a lawful application or legal duty requires it.
+
+We may use technical processors to host or operate databases, authenticate accounts, send email or push messages, store or transfer attachments, monitor service health, or protect the Platform. The codebase visible during preparation includes a MongoDB-backed customer account repository, a backend API, notification components, and Cloudinary-related media handling in parts of the broader product. This is not a complete or verified production subprocessor list. Bliss must identify the actual providers, contracts, data locations, and roles before publishing a final version.
+
+We may share information when required by a valid legal process, to respond to a competent authority, to protect rights or safety, to investigate suspected fraud or abuse, or in connection with a lawful business reorganization. We will consider the scope of the request, applicable law, and available safeguards. A business transfer does not remove privacy rights or permit unrelated use.
+
+We do not intend to make a profile publicly searchable merely because the product includes candidate or employer marketplace modules. If a service includes profile visibility, we should tell you what fields will be shared, with whom, and how to change the setting before publication. Review content you post to a marketplace or send to an employer because a recipient may copy it, subject to their own duties and applicable law.
+
+8. International processing
+The business may operate across borders, and a provider or recipient may process information in a country other than the one in which you live. The countries involved and any transfer safeguards must be confirmed from the production configuration before publication. If the applicable law requires an adequacy decision, standard contractual clauses, an assessment, or another transfer mechanism, Bliss must put that measure in place and explain it as required.
+
+When you request an international recruitment, visa, travel, or document service, transfer of relevant information to a destination-country employer, supplier, clinic, government authority, or representative may be necessary to respond. The recipient may be subject to different local privacy rules. We should limit the transferred fields, identify the recipient category, and provide additional information or consent when required.
+
+9. Data security and incident response
+Bliss should use appropriate organizational and technical safeguards proportionate to the sensitivity of information and the risks of the service. Controls may include access restrictions, authentication, secure transport, password hashing, backups, staff training, incident monitoring, and supplier security requirements. The software includes account and messaging components, but this draft does not claim that every system is independently certified, impenetrable, encrypted at rest, or free from risk.
+
+No internet service can guarantee absolute security. You can help protect information by using a unique password, keeping devices updated, enabling suitable device security, signing out of shared devices, checking recipient identity, and promptly reporting suspicious activity. Never send an authentication code or password to someone claiming to be an agent.
+
+If Bliss becomes aware of a security incident involving personal information, it should assess the incident, contain it, preserve relevant evidence, and notify affected people or authorities when required by applicable law. The timing and content of notification depend on law and the nature of the incident. The final business process must identify an accountable incident lead and an address customers can use to report a suspected compromise.
+
+10. Retention and deletion
+We keep personal data only for as long as reasonably necessary for the purpose for which it was collected, taking into account an active application or booking, customer support, account security, payment reconciliation, legal record duties, dispute resolution, fraud prevention, and the establishment or defense of legal claims. Different categories may have different periods. A service provider may also retain a limited record under its own legal obligations.
+
+This draft does not invent a number of months or years. Bliss must confirm an operational retention schedule for profiles, credentials, consent records, messages, attachments, travel and recruitment applications, payment information, security logs, backups, and closed accounts. It must also explain deletion from live systems, backups, disaster-recovery copies, and processor systems, including any delay before a backup cycle expires.
+
+When a purpose ends, we should delete or de-identify the information unless a legal or operational reason justifies continued retention. If the law requires a record to be held, the record should be restricted to that purpose and retained for the applicable period. A request to close an account does not erase a legal duty, but we should explain which records remain and why when legally permitted.
+
+11. Your rights and requests
+Depending on your location and the applicable law, you may have rights to access personal information, obtain a copy, correct inaccurate data, request erasure, restrict or object to processing, withdraw consent, request portability, challenge certain automated decisions, or complain to a regulator. Some rights have conditions, exceptions, or identity-verification safeguards. Nothing in this draft removes a right that local law provides.
+
+Use the privacy contact route displayed in the Platform and state the account email, the right you wish to exercise, and enough detail for us to locate the record. Do not send a password, security code, or full identity document unless we explain why it is necessary and provide a secure channel. We may ask for proportionate verification to prevent disclosure to the wrong person. If you act for someone else, we may ask for proof of authority.
+
+We will handle a valid request within the period required by law and explain if we need an extension, clarification, or lawful exception. If we cannot fulfill a request fully, we should explain the reason and any available review or complaint option. A correction to a passport, visa, employment, or payment record may need supporting evidence and may have to be relayed to a recipient that already received the original information.
+
+12. Children and other dependent persons
+The customer account is intended for a person legally able to agree to online services. A service may involve a minor or dependent, such as a family travel request, but a responsible adult must act with appropriate authority and provide only necessary information. The age thresholds and verification practices must be confirmed for each jurisdiction and service before launch.
+
+If you believe a child has provided personal information without required permission, contact the privacy route shown in the Platform. We will assess the report and take appropriate steps under applicable law. Do not send a child’s identity document or medical record through ordinary chat unless the service explicitly requires it and a secure channel has been identified.
+
+13. Automated processing and decisions
+The visible account flow uses form validation and authentication checks. A workflow status, suggested result, notification, or automated routing may help staff handle a request, but should not be represented as a final government, employer, medical, or travel decision. The final production privacy notice must identify any profiling or automated decision-making that has a significant effect on an individual, the logic and consequences at a useful level, and any right to human review required by law.
+
+We do not claim in this draft that Bliss uses artificial intelligence to decide visa eligibility, select candidates, approve a job, set a medical result, or determine travel authorization. If such a system is later used, Bliss should assess its risks, accuracy, fairness, transparency, human oversight, and legal requirements, and inform affected users before relying on the outcome.
+
+14. Cookies, browser storage and app permissions
+The web version may use necessary browser storage for a session, saved preferences, or local application data. The exact cookies, storage keys, analytics tools, and advertising technologies must be verified from the deployed web build. A cookie notice should name non-essential tracking technologies and present a lawful choice before setting them when required. This draft does not represent that the Platform uses or does not use a particular analytics cookie.
+
+The mobile application may request permission for notifications, camera, image selection, file access, microphone, or other device capability when a user starts a related function. An operating-system permission allows the app to use a technical capability; it is not blanket consent for every later purpose. The app should request the permission at the time it is needed and explain the feature. You can usually change device permissions in system settings, though doing so may disable a feature.
+
+15. Third-party suppliers
+A travel, payment, clinic, recruitment, employer, messaging, or document provider may act as an independent controller for some processing and as a processor for other tasks. Their identity and relationship should be described in the applicable service information. Read their notices before sharing information directly with them. Bliss cannot control an independent supplier’s separate processing, but will remain responsible for duties that law or an agreement assigns to Bliss.
+
+16. Marketing and preferences
+Promotional and campaign messages are optional. If you choose them, Bliss may use your contact details and declared service interests to send relevant updates through selected channels, subject to your settings and applicable law. We should not infer a promotional preference from a required service notice or use an unchecked box as consent.
+
+The registration campaign checkbox is unchecked by default and is not required to create an account. If you select it, your WhatsApp number is added to the opted-in campaign contact list and your preference is recorded for WhatsApp, email, in-app, and push updates. You can withdraw campaign consent by contacting Bliss support or replying STOP to a WhatsApp campaign message.
+
+You may withdraw marketing consent at any time through an account preference, an unsubscribe control, or a contact method that Bliss provides. A request to stop email marketing will not necessarily stop operational messages about a current application, account security, a payment, a booking, a complaint, or a legal notice. We should maintain a suppression record so that a valid opt-out is respected without using the contact details for campaigns.
+
+17. Changes to this Policy
+We may update this Policy when practices, technology, law, or service features change. The revised text should display a new version date and, if material, explain what changed and how it affects people. Where consent is the legal basis for a new purpose, a policy update alone is not a substitute for asking for consent.
+
+If a change materially affects your rights or a service already in progress, Bliss should provide notice where required and give a reasonable route to ask questions. The version accepted at account registration should be recorded. Historical versions should be retained so we can explain what notice applied at a particular time, subject to appropriate access controls.
+
+18. Contact and final review requirements
+Use the privacy or customer-support contact displayed in the Platform to request access, correction, deletion, consent withdrawal, or an explanation of a data-sharing event. The final published version must state the legal controller’s full verified name, registered address, privacy email or other direct contact, relevant representative or data-protection officer details if required, applicable regulator information, and a channel for reporting a security concern.
+
+Before launch, Bliss must compare this notice with live database configuration, hosting and backup locations, notification-token storage, chat and attachment processing, analytics and cookie behavior, payment and travel integrations, support workflows, access permissions, retention schedules, and processor contracts. Remove any statement that does not match reality. Add any materially important practice that is missing. The legal owner should approve the final version and date it before treating it as the binding notice.

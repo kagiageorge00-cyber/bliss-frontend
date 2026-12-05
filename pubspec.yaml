@@ -1,0 +1,139 @@
+name: bliss_mobile
+description: connecting people to global opportunities.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.5
+  shared_preferences: ^2.1.1
+  file_picker: ^10.3.7
+  qr_flutter: ^4.1.0
+  # Firebase packages removed — using backend shims instead
+  image_picker: ^1.2.1
+  image_picker_for_web: ^3.1.1
+  intl: ^0.17.0
+  characters: 1.4.0
+  mime: ^2.0.0
+  fl_chart: ^0.68.0
+  http: ^1.1.0
+  cached_network_image: ^3.2.3
+  font_awesome_flutter: ^10.2.1
+  uuid: ^3.0.7
+  video_player: ^2.8.3
+  record: ^6.2.1
+  chewie: ^1.7.1
+  mpesa_flutter_plugin: ^1.6.1
+  provider: ^6.0.5
+  flutterwave_standard: ^1.1.0
+  agora_rtc_engine: ^6.3.0
+  permission_handler: ^11.4.0
+  fluttertoast: ^8.2.0
+  google_sign_in: ^6.2.0 
+  pdf: ^3.11.0
+  printing: ^5.12.0
+  flutter_secure_storage: ^9.0.0
+  encrypt: ^5.0.3
+  flutter_stripe: ^10.1.1
+  url_launcher: ^6.2.2
+  go_router: ^13.0.0
+  # firebase_messaging removed; use backend push/notifications
+  socket_io_client: ^2.0.0
+  firebase_core: ^5.0.0
+  firebase_messaging: ^17.0.0
+  flutter_local_notifications: ^22.3.3
+  web: ^1.1.1
+  
+  
+
+
+
+
+
+
+  
+   
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  lints: ^6.0.0
+  mockito: ^5.4.4
+  build_runner: ^2.4.6
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - bliss_app/assets/legal/terms_of_use.md
+    - bliss_app/assets/legal/privacy_policy.md
+    - bliss_app/assets/legal/communications_policy.md
+    - assets/images/banner1.png
+    - assets/images/banner2.png
+    - assets/images/banner3.png
+    - assets/images/banner4.png
+    - assets/images/candidatebanner1.svg
+    - assets/images/candidatebanner2.svg
+    - assets/images/candidatebanner3.svg
+    - assets/images/candidatebanner4.svg
+    - assets/images/candidatebanner5.svg
+    - assets/images/logo.png
+    - assets/images/background1.png
+    - assets/images/candidateslide1.jpeg
+    - assets/images/candidateslide2.jpeg
+    - assets/images/candidateslide3.jpeg
+    - assets/images/candidateslide4.jpeg
+    - assets/images/candidateslide5.jpeg
+    - assets/images/agentslide1.jpeg
+    - assets/images/agentslide2.jpeg
+    - assets/images/agentslide3.jpeg
+    - assets/images/agentlide4.jpeg
+    - assets/images/agentslide5.jpeg
+    - assets/images/employerslide1.jpeg
+    - assets/images/employerslide2.jpeg
+    - assets/images/employerslide3.jpeg
+    - assets/images/employerslide4.jpeg
+    - assets/images/employerslide5.jpeg
+    - assets/images/employerslide6.jpeg
+    - assets/images/employerslide7.jpeg
+    - assets/images/slide1.jpeg
+    - assets/images/slide2.jpeg
+    - assets/images/global1.png
+    - assets/images/global2.png
+    - assets/images/global3.png
+    - assets/images/slide3.jpeg
+    - assets/images/slide4.jpeg
+    - assets/images/slide5.jpeg
+    - assets/images/success1.png
+    - assets/images/success2.png
+    - assets/images/success3.png
+    - assets/images/success4.png
+    - assets/images/success5.png
+    - assets/images/success6.png
+    - assets/images/success7.png
+    - assets/images/success8.png
+    - assets/images/medical.png
+    - assets/images/employerslide2.jpeg
+    - assets/images/employerslide3.jpeg
+    - assets/images/employerslide4.jpeg
+    - assets/images/employerslide5.jpeg
+    - assets/images/employerslide6.jpeg
+    - assets/images/employerslide7.jpeg
+
+  # fonts:
+  #   # Using system Roboto font instead of Inter
+  #   - family: Inter
+  #     fonts:
+  #       - asset: fonts/Inter-Regular.ttf
+  #       - asset: fonts/Inter-Medium.ttf
+  #         weight: 500
+  #       - asset: fonts/Inter-SemiBold.ttf
+  #         weight: 600
+  #       - asset: fonts/Inter-Bold.ttf
+  #         weight: 700
