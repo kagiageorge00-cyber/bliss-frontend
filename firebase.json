@@ -1,0 +1,18 @@
+{
+  "hosting": {
+    "site": "bliss-connect-a8a73",
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "firebase.*.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
